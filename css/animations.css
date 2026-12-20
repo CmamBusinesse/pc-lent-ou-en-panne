@@ -1,0 +1,46 @@
+/* ==========================================================
+   animations.css : effets visuels en CSS pur
+   (les effets au défilement sont dans js/main.js avec GSAP)
+   ========================================================== */
+
+@keyframes floaty   { 50% { transform: translateY(-14px); } }
+@keyframes ring     { from { box-shadow: 0 0 0 0 rgba(255, 154, 46, .55); } to { box-shadow: 0 0 0 18px rgba(255, 154, 46, 0); } }
+@keyframes shine    { from { transform: translateX(-130%) skewX(-20deg); } to { transform: translateX(260%) skewX(-20deg); } }
+@keyframes marquee  { to { transform: translateX(-50%); } }
+@keyframes drift    { 50% { transform: translate(30px, -24px) scale(1.08); } }
+@keyframes badgeBob { 50% { transform: translateY(-8px); } }
+
+/* Couverture qui flotte */
+.cover-float { animation: floaty 6s ease-in-out infinite; }
+
+/* Pastilles flottantes autour de la couverture */
+.fb-1 { animation: badgeBob 4.5s ease-in-out infinite; }
+.fb-2 { animation: badgeBob 5.5s ease-in-out .8s infinite; }
+
+/* Halos lumineux qui dérivent doucement */
+.glow-a { animation: drift 14s ease-in-out infinite; }
+.glow-b { animation: drift 18s ease-in-out -6s infinite; }
+
+/* Bouton principal : pulsation + reflet au survol */
+.pulse { animation: ring 2.4s ease-out infinite; }
+.pulse:hover { animation: none; }
+.btn-primary::after {
+  content: ""; position: absolute; top: 0; left: 0; width: 40%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .55), transparent);
+  transform: translateX(-130%) skewX(-20deg);
+  pointer-events: none;
+}
+.btn-primary:hover::after { animation: shine .8s ease; }
+
+/* Défilement continu des acheteurs (pause au survol) */
+.marquee-track { animation: marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* Respect du réglage « réduire les animations » */
+@media (prefers-reduced-motion: reduce) {
+  .cover-float, .fb-1, .fb-2, .glow-a, .glow-b, .pulse, .marquee-track,
+  .btn-primary:hover::after { animation: none !important; }
+  .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+  html { scroll-behavior: auto; }
+  .card, .btn, .acc-panel, .acc-btn .icon, .sticky-cta { transition: none !important; }
+}

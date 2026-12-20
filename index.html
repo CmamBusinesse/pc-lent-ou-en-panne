@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC Lent ou En Panne ? Le Guide Ultime de Dépannage | Ebook PDF pour Windows</title>
+  <meta name="description" content="Ebook PDF de 57 pages pour diagnostiquer, réparer et optimiser votre PC Windows étape par étape, même sans connaissances en informatique. 3 bonus inclus.">
+  <meta name="theme-color" content="#0B1530">
+  <meta property="og:title" content="PC Lent ou En Panne ? Le Guide Ultime de Dépannage">
+  <meta property="og:description" content="Réparez et accélérez votre PC Windows vous-même. Ebook PDF de 57 pages + 3 bonus.">
+  <meta property="og:image" content="assets/couverture.jpg">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- ============ Icônes (sprite SVG) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zM4 5.5v16M8 7h8"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2.5 0-4-1-4-2.5S9.5 2 12 7zm0 0c2.5 0 4-1 4-2.5S14.5 2 12 7z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-device" viewBox="0 0 24 24"><rect x="3" y="4" width="14" height="10" rx="1.5"/><path d="M1 18h18M19 8h2a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 7H5v6h4v3a3 3 0 0 1-3 3M19 7h-4v6h4v3a3 3 0 0 1-3 3"/></symbol>
+</svg>
+
+<div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+<!-- ============ En-tête ============ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Retour en haut">
+      <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-bolt"/></svg></span>
+      <span>PC Lent ou En Panne ?</span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#contenu">Contenu</a>
+      <a href="#bonus">Bonus</a>
+      <a href="#avis">Avis</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" data-pay href="#offre">Obtenir le guide</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"><span class="glow glow-a"></span><span class="glow glow-b"></span></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="badge" data-hero><svg class="icon"><use href="#i-book"/></svg><span>Ebook PDF · <span data-pages>57</span> pages · Pour Windows</span></span>
+      <h1 data-hero>PC Lent ou En&nbsp;Panne&nbsp;? <span class="accent">Le Guide Ultime de Dépannage</span></h1>
+      <p class="lead" data-hero>Apprenez à résoudre les problèmes les plus courants de votre PC Windows et à le maintenir performant, même sans connaissances en informatique.</p>
+
+      <ul class="pains" data-hero>
+        <li><svg class="icon"><use href="#i-x"/></svg> Votre ordinateur devient lent ?</li>
+        <li><svg class="icon"><use href="#i-x"/></svg> Il bloque régulièrement ?</li>
+        <li><svg class="icon"><use href="#i-x"/></svg> Il met plusieurs minutes à démarrer ?</li>
+        <li><svg class="icon"><use href="#i-x"/></svg> Vous rencontrez des erreurs que vous ne comprenez pas ?</li>
+      </ul>
+      <p class="hero-note" data-hero>Vous n’avez pas forcément besoin d’acheter un nouvel ordinateur ou de payer un réparateur coûteux.</p>
+
+      <div class="cta-row" data-hero>
+        <a class="btn btn-primary btn-lg pulse" data-pay href="#offre">
+          Je télécharge mon guide <svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="price-inline">
+          <s data-price-old></s>
+          <strong data-price-now></strong>
+          <span class="chip-off">-<span data-discount></span> %</span>
+        </div>
+      </div>
+
+      <ul class="trust" data-hero>
+        <li><svg class="icon"><use href="#i-bolt"/></svg> Accès immédiat après paiement</li>
+        <li><svg class="icon"><use href="#i-gift"/></svg> 3 bonus inclus</li>
+        <li><svg class="icon"><use href="#i-device"/></svg> PC, tablette ou téléphone</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" data-hero>
+      <div class="cover-wrap" id="cover-wrap">
+        <div class="cover-float">
+          <img class="cover" id="cover" src="assets/couverture.jpg" width="900" height="1124" alt="Couverture de l'ebook PC Lent ou En Panne ? Le Guide Ultime de Dépannage">
+        </div>
+        <span class="float-badge fb-1"><strong data-pages>57</strong> pages</span>
+        <span class="float-badge fb-2"><strong>3</strong> bonus</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Preuve d'achat : défilement continu -->
+<section class="proof" aria-labelledby="proof-title">
+  <div class="container">
+    <h2 id="proof-title" class="proof-title">Ils ont déjà acheté le guide</h2>
+  </div>
+  <div class="marquee" id="marquee">
+    <ul class="marquee-track">
+      <li><span class="avatar" aria-hidden="true">MT</span><span><strong>Moussa T.</strong><small>Achat confirmé · 30 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">FT</span><span><strong>Fayla T.</strong><small>Achat confirmé · 30 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">AD</span><span><strong>Ahmadou D.</strong><small>Achat confirmé · 30 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">BL</span><span><strong>Boam L.</strong><small>Achat confirmé · 21 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">RA</span><span><strong>René A.</strong><small>Achat confirmé · 21 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">YN</span><span><strong>Yves N.</strong><small>Achat confirmé · 13 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">AO</span><span><strong>Alphonse O.</strong><small>Achat confirmé · 13 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">CB</span><span><strong>Crépin B.</strong><small>Achat confirmé · 13 août 2026</small></span></li>
+      <li><span class="avatar" aria-hidden="true">JB</span><span><strong>Junior B.</strong><small>Achat confirmé · 8 août 2026</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Chiffres clés -->
+<section class="stats" aria-label="Le guide en chiffres">
+  <div class="container stats-grid">
+    <div class="stat" data-reveal><strong><span data-count="57">57</span></strong><span>pages pratiques</span></div>
+    <div class="stat" data-reveal><strong><span data-count="3">3</span></strong><span>bonus exclusifs</span></div>
+    <div class="stat" data-reveal><strong><span data-count="15">15</span></strong><span>logiciels gratuits</span></div>
+    <div class="stat" data-reveal><strong><span data-count="30">30</span></strong><span>raccourcis clavier</span></div>
+  </div>
+</section>
+
+<!-- ============ 2. PROBLÈME ============ -->
+<section class="section" id="probleme">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <h2>Votre ordinateur vous fait-il perdre du temps chaque jour ?</h2>
+      <p>Un ordinateur lent peut rapidement devenir une source de frustration.</p>
+    </header>
+
+    <div class="grid grid-4">
+      <article class="card" data-reveal><span class="card-ico bad"><svg class="icon"><use href="#i-x"/></svg></span><p>Vous ouvrez un logiciel et vous devez attendre plusieurs secondes ?</p></article>
+      <article class="card" data-reveal><span class="card-ico bad"><svg class="icon"><use href="#i-x"/></svg></span><p>Votre navigateur bloque lorsque vous ouvrez plusieurs pages ?</p></article>
+      <article class="card" data-reveal><span class="card-ico bad"><svg class="icon"><use href="#i-x"/></svg></span><p>Votre PC redémarre sans raison ou affiche des messages d’erreur ?</p></article>
+      <article class="card" data-reveal><span class="card-ico bad"><svg class="icon"><use href="#i-x"/></svg></span><p>Vous avez peur de toucher aux réglages par crainte d’aggraver le problème ?</p></article>
+    </div>
+
+    <div class="prose center" data-reveal>
+      <p>Beaucoup de personnes pensent qu’un ordinateur lent signifie automatiquement qu’il est vieux ou qu’il faut le remplacer. Pourtant, dans de nombreux cas, le problème vient simplement d’un manque d’entretien, de mauvais réglages ou de petites erreurs facilement corrigibles.</p>
+    </div>
+
+    <blockquote class="statement" data-reveal>
+      <span>Le problème n’est pas forcément votre ordinateur.</span>
+      <strong>Le problème est souvent de ne pas connaître les bonnes méthodes.</strong>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ 3. SOLUTION ============ -->
+<section class="section section-dark" id="solution">
+  <div class="container split">
+    <div data-reveal>
+      <span class="eyebrow">La solution</span>
+      <h2>Un guide simple pour dépanner votre PC vous-même</h2>
+      <p>« PC Lent ou En Panne ? Le Guide Ultime de Dépannage » a été conçu pour aider toutes les personnes qui utilisent un ordinateur Windows et qui souhaitent apprendre à résoudre les problèmes les plus fréquents.</p>
+      <ul class="pills">
+        <li>Pas besoin d’être informaticien.</li>
+        <li>Pas besoin de connaître des termes compliqués.</li>
+        <li>Pas besoin d’acheter des logiciels coûteux.</li>
+      </ul>
+    </div>
+    <div data-reveal>
+      <p class="mini-title">Ce guide vous accompagne avec des explications simples et des méthodes pratiques pour :</p>
+      <ul class="checks checks-light">
+        <li><svg class="icon"><use href="#i-check"/></svg> Identifier les causes d’un ordinateur lent</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Améliorer les performances de votre PC</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Résoudre certains problèmes de démarrage</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Corriger les erreurs courantes de Windows</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Éviter les pannes grâce à un meilleur entretien</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Garder votre ordinateur plus rapide plus longtemps</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. CE QUE VOUS ALLEZ DÉCOUVRIR ============ -->
+<section class="section" id="contenu">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <h2>Ce que vous allez découvrir dans cet ebook</h2>
+      <p>Dans ce guide de <span data-pages>57</span> pages, vous apprendrez les bases essentielles pour mieux comprendre votre ordinateur et intervenir efficacement.</p>
+    </header>
+
+    <div class="grid grid-3 steps">
+      <article class="card step" data-reveal><span class="num">01</span><h3>Comprendre pourquoi votre PC devient lent</h3><p>Découvrez les principales causes des ralentissements et comment les identifier rapidement.</p></article>
+      <article class="card step" data-reveal><span class="num">02</span><h3>Nettoyer et optimiser votre ordinateur</h3><p>Apprenez les bonnes pratiques pour libérer de l’espace et améliorer les performances.</p></article>
+      <article class="card step" data-reveal><span class="num">03</span><h3>Résoudre les problèmes courants de Windows</h3><p>Découvrez comment réagir face aux erreurs, blocages et problèmes fréquents.</p></article>
+      <article class="card step" data-reveal><span class="num">04</span><h3>Entretenir votre PC pour éviter les futures pannes</h3><p>Mettez en place une routine simple pour conserver un ordinateur performant.</p></article>
+      <article class="card step" data-reveal><span class="num">05</span><h3>Adopter les bonnes habitudes informatiques</h3><p>Apprenez les réflexes qui permettent de prolonger la durée de vie de votre machine.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. YOUTUBE ============ -->
+<section class="section section-soft" id="youtube">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <h2>Pourquoi acheter cet ebook alors que YouTube est gratuit ?</h2>
+      <p>C’est vrai, YouTube contient énormément de tutoriels gratuits. Mais le problème est que les informations sont souvent dispersées.</p>
+    </header>
+
+    <div class="versus">
+      <div class="versus-col versus-bad" data-reveal>
+        <h3>Sur Internet, vous devez chercher pendant des heures</h3>
+        <ul class="checks">
+          <li class="no"><svg class="icon"><use href="#i-x"/></svg> Une vidéo pour un problème de lenteur</li>
+          <li class="no"><svg class="icon"><use href="#i-x"/></svg> Une autre pour un problème de démarrage</li>
+          <li class="no"><svg class="icon"><use href="#i-x"/></svg> Une autre encore pour une erreur Windows</li>
+        </ul>
+        <p class="muted">Certaines explications sont trop techniques, d’autres sont incomplètes ou ne correspondent pas à votre problème.</p>
+      </div>
+      <div class="versus-col versus-good" data-reveal>
+        <h3>Avec cet ebook, vous avez</h3>
+        <ul class="checks">
+          <li><svg class="icon"><use href="#i-check"/></svg> Un guide structuré au même endroit</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Une méthode claire à suivre étape par étape</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Des explications adaptées aux débutants</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Une véritable boîte à outils pour votre ordinateur</li>
+        </ul>
+        <p class="strong">Vous ne perdez plus votre temps à chercher des solutions partout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. HISTOIRE ============ -->
+<section class="section" id="histoire">
+  <div class="container narrow">
+    <article class="story" data-reveal>
+      <span class="eyebrow">Une histoire authentique</span>
+      <p>Pendant longtemps, je pensais qu'un ordinateur lent était simplement un ordinateur en fin de vie.</p>
+      <p>À chaque ralentissement, chaque écran bleu ou chaque blocage, je croyais qu'il fallait forcément dépenser beaucoup d'argent pour le faire réparer ou en acheter un nouveau.</p>
+      <p>Comme beaucoup de personnes, j'ai perdu des heures à regarder des vidéos sur Internet. Certaines fonctionnaient, d'autres non. Les explications étaient souvent trop techniques ou incomplètes, et je finissais encore plus perdu qu'au départ.</p>
+      <p>C'est en me formant et en pratiquant que j'ai compris une chose essentielle :</p>
+      <p class="highlight">La majorité des problèmes d'un PC peuvent être résolus facilement lorsqu'on suit la bonne méthode.</p>
+      <p>J'ai découvert qu'un simple nettoyage, quelques réglages ou une bonne organisation du système pouvaient redonner une seconde vie à un ordinateur que l'on croyait bon pour la casse.</p>
+      <p>C'est pour cette raison que j'ai créé « PC Lent ou En Panne ? Le Guide Ultime de Dépannage ».</p>
+      <p>Mon objectif est simple : vous éviter de perdre du temps, de l'argent et de la frustration grâce à un guide clair, pratique et accessible à tous.</p>
+      <ul class="pills pills-dark">
+        <li>Pas de jargon compliqué.</li>
+        <li>Pas de solutions inutiles.</li>
+        <li>Uniquement des conseils concrets expliqués simplement.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 7. CE QUE VOUS OBTENEZ ============ -->
+<section class="section section-soft" id="bonus">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <h2>Ce que vous obtenez aujourd’hui</h2>
+      <p>En achetant votre ebook, vous recevez :</p>
+    </header>
+
+    <article class="main-offer card" data-reveal>
+      <img src="assets/couverture.jpg" width="900" height="1124" loading="lazy" alt="Couverture de l'ebook principal">
+      <div>
+        <span class="tag"><svg class="icon"><use href="#i-book"/></svg> Ebook principal</span>
+        <h3>PC Lent ou En Panne ? Le Guide Ultime de Dépannage</h3>
+        <ul class="checks">
+          <li><svg class="icon"><use href="#i-check"/></svg> Format PDF</li>
+          <li><svg class="icon"><use href="#i-check"/></svg><span><span data-pages>57</span> pages de contenu pratique</span></li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Accessible aux débutants</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Consultation sur ordinateur, tablette ou téléphone</li>
+        </ul>
+
+        <div class="accordion" data-accordion>
+          <h4>
+            <button class="acc-btn" type="button" aria-expanded="false" aria-controls="sommaire-panel" id="sommaire-btn">
+              Voir le sommaire détaillé <svg class="icon"><use href="#i-plus"/></svg>
+            </button>
+          </h4>
+          <div class="acc-panel" id="sommaire-panel" role="region" aria-labelledby="sommaire-btn">
+            <div class="acc-inner">
+              <ol class="toc">
+                <li>Introduction · Pourquoi 80 % des pannes se règlent en quelques minutes</li>
+                <li>Chapitre 1 · Diagnostic Express : trouver l'origine du problème en 5 minutes</li>
+                <li>Chapitre 2 · Booster son PC : nettoyer, optimiser et accélérer Windows</li>
+                <li>Chapitre 3 · Éliminer les virus et protéger son ordinateur</li>
+                <li>Chapitre 4 · Le guide de dépannage : résoudre les pannes les plus courantes (PC qui ne démarre plus, écran noir, écran bleu, PC figé, Wi-Fi, plus de son, clavier ou souris)</li>
+                <li>Chapitre 5 · Sauvegarder et récupérer ses données sans stress</li>
+                <li>Chapitre 6 · Les outils cachés de Windows pour réparer son PC comme un pro</li>
+                <li>Chapitre 7 · Entretenir son ordinateur et éviter les pannes futures</li>
+                <li>Chapitre 8 · Les meilleures astuces pour garder un PC rapide toute l'année</li>
+                <li>Conclusion · La routine de 10 minutes pour un PC toujours performant</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="grid grid-3 bonus-grid">
+      <article class="card bonus" data-reveal>
+        <span class="tag tag-orange"><svg class="icon"><use href="#i-gift"/></svg> Bonus 1</span>
+        <h3>Checklist complète de dépannage</h3>
+        <p>Une checklist pratique qui vous guide pas à pas pour diagnostiquer et résoudre les problèmes les plus courants de votre ordinateur. Vous apprendrez à :</p>
+        <ul class="checks">
+          <li><svg class="icon"><use href="#i-check"/></svg> Vérifier les causes d'un PC lent</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Diagnostiquer un ordinateur qui ne démarre plus</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Résoudre les plantages et erreurs système</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Identifier les problèmes de surchauffe</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Corriger les problèmes de connexion Internet</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Sauvegarder vos données avant toute manipulation</li>
+        </ul>
+      </article>
+      <article class="card bonus" data-reveal>
+        <span class="tag tag-orange"><svg class="icon"><use href="#i-gift"/></svg> Bonus 2</span>
+        <h3>Les 15 logiciels gratuits indispensables</h3>
+        <p>Une sélection des meilleurs logiciels gratuits pour entretenir, protéger et optimiser votre PC. Vous découvrirez :</p>
+        <ul class="checks">
+          <li><svg class="icon"><use href="#i-check"/></svg> Des outils de nettoyage</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Des logiciels de sécurité</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Des utilitaires de diagnostic</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Des outils de sauvegarde</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Des logiciels pour améliorer les performances</li>
+        </ul>
+      </article>
+      <article class="card bonus" data-reveal>
+        <span class="tag tag-orange"><svg class="icon"><use href="#i-gift"/></svg> Bonus 3</span>
+        <h3>Les 30 raccourcis clavier qui font gagner du temps</h3>
+        <p>Un guide pratique regroupant les raccourcis Windows les plus utiles. Grâce à ce bonus, vous pourrez :</p>
+        <ul class="checks">
+          <li><svg class="icon"><use href="#i-check"/></svg> Travailler plus rapidement</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Gagner du temps chaque jour</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Naviguer facilement dans Windows</li>
+          <li><svg class="icon"><use href="#i-check"/></svg> Utiliser votre ordinateur comme un professionnel</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="prose center toolbox" data-reveal>
+      <h3>Une véritable boîte à outils informatique</h3>
+      <p>Ces bonus ont été conçus pour compléter votre apprentissage. Ils vous permettront non seulement de résoudre certains problèmes de votre PC, mais aussi de prévenir les pannes et d’améliorer votre productivité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. POUR QUI ============ -->
+<section class="section" id="pour-qui">
+  <div class="container narrow">
+    <header class="section-head" data-reveal>
+      <h2>Cet ebook est fait pour vous si :</h2>
+    </header>
+    <ul class="checks checks-big" data-reveal>
+      <li><svg class="icon"><use href="#i-check"/></svg> Vous utilisez un ordinateur Windows</li>
+      <li><svg class="icon"><use href="#i-check"/></svg> Votre PC est devenu lent avec le temps</li>
+      <li><svg class="icon"><use href="#i-check"/></svg> Vous voulez éviter les frais de réparation inutiles</li>
+      <li><svg class="icon"><use href="#i-check"/></svg> Vous êtes débutant en informatique</li>
+      <li><svg class="icon"><use href="#i-check"/></svg> Vous souhaitez mieux comprendre votre ordinateur</li>
+      <li><svg class="icon"><use href="#i-check"/></svg> Vous voulez apprendre à résoudre les problèmes vous-même</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 9. AVIS ============ -->
+<section class="section section-soft" id="avis">
+  <div class="container">
+    <header class="section-head" data-reveal>
+      <h2>Ce que disent nos lecteurs</h2>
+    </header>
+    <div class="grid grid-4 reviews">
+      <figure class="card review" data-reveal>
+        <div class="stars" role="img" aria-label="5 étoiles sur 5"><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg></div>
+        <blockquote>« Je pensais que mon ordinateur était bon à remplacer. Grâce à ce guide, j'ai suivi les étapes et il est devenu beaucoup plus rapide. Les explications sont très simples. »</blockquote>
+        <figcaption><span class="review-avatar" aria-hidden="true">JM</span><span><strong>Jean M.</strong> · Cotonou, Bénin</span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal>
+        <div class="stars" role="img" aria-label="5 étoiles sur 5"><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg></div>
+        <blockquote>« Je ne connais presque rien en informatique, mais j'ai réussi à résoudre un problème de démarrage toute seule. Je recommande cet ebook à tous les débutants. »</blockquote>
+        <figcaption><span class="review-avatar" aria-hidden="true">AK</span><span><strong>Aïcha K.</strong> · Lomé, Togo</span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal>
+        <div class="stars" role="img" aria-label="5 étoiles sur 5"><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg></div>
+        <blockquote>« Les bonus sont vraiment utiles, surtout la checklist de dépannage. C'est un guide que je garde toujours sur mon ordinateur. »</blockquote>
+        <figcaption><span class="review-avatar" aria-hidden="true">PN</span><span><strong>Patrick N.</strong> · Douala, Cameroun</span></figcaption>
+      </figure>
+      <figure class="card review" data-reveal>
+        <div class="stars" role="img" aria-label="5 étoiles sur 5"><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg><svg class="icon star"><use href="#i-star"/></svg></div>
+        <blockquote>« Enfin un guide clair et sans langage compliqué. J'ai économisé les frais d'un réparateur grâce aux conseils de cet ebook. »</blockquote>
+        <figcaption><span class="review-avatar" aria-hidden="true">GA</span><span><strong>Grâce A.</strong> · Abidjan, Côte d'Ivoire</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. OFFRE FINALE ============ -->
+<section class="section section-dark final" id="offre">
+  <div class="hero-bg" aria-hidden="true"><span class="glow glow-a"></span></div>
+  <div class="container final-grid">
+    <div data-reveal>
+      <h2>Votre ordinateur mérite une seconde chance</h2>
+      <p>Ne laissez plus un PC lent vous faire perdre du temps chaque jour. Avec les bonnes méthodes, vous pouvez apprendre à mieux comprendre votre ordinateur, résoudre certains problèmes et améliorer ses performances.</p>
+      <p class="strong-light">Commencez maintenant à reprendre le contrôle de votre ordinateur.</p>
+    </div>
+    <aside class="price-card" data-reveal aria-label="Offre">
+      <p class="price-lead">Pour seulement</p>
+      <div class="price-line"><s data-price-old></s><span class="chip-off">-<span data-discount></span> %</span></div>
+      <div class="price-big" data-price-now></div>
+      <ul class="checks checks-light">
+        <li><svg class="icon"><use href="#i-check"/></svg><span>Un guide complet de <span data-pages>57</span> pages</span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg> 3 bonus exclusifs</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Un accès immédiat après paiement</li>
+        <li><svg class="icon"><use href="#i-check"/></svg> Des méthodes simples accessibles aux débutants</li>
+      </ul>
+      <a class="btn btn-primary btn-lg btn-block pulse" data-pay href="#offre"><span>Je télécharge mon guide maintenant</span> <svg class="icon"><use href="#i-arrow"/></svg></a>
+      <p class="secure"><svg class="icon"><use href="#i-shield"/></svg> Paiement en ligne sécurisé</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 11. FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container narrow">
+    <header class="section-head" data-reveal>
+      <h2>Questions fréquentes</h2>
+    </header>
+    <div class="faq" data-accordion data-reveal>
+      <div class="faq-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq1" id="faq1-btn">Pourquoi acheter cet ebook alors que YouTube est gratuit ? <svg class="icon"><use href="#i-plus"/></svg></button></h3>
+        <div class="acc-panel" id="faq1" role="region" aria-labelledby="faq1-btn"><div class="acc-inner"><p>Parce que toutes les informations sont regroupées dans un seul guide structuré et facile à suivre.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq2" id="faq2-btn">Est-ce que les méthodes fonctionnent sur tous les PC ? <svg class="icon"><use href="#i-plus"/></svg></button></h3>
+        <div class="acc-panel" id="faq2" role="region" aria-labelledby="faq2-btn"><div class="acc-inner"><p>Les conseils sont adaptés aux ordinateurs Windows et aux problèmes les plus courants.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq3" id="faq3-btn">Vais-je devoir acheter des logiciels payants ? <svg class="icon"><use href="#i-plus"/></svg></button></h3>
+        <div class="acc-panel" id="faq3" role="region" aria-labelledby="faq3-btn"><div class="acc-inner"><p>Non. Plusieurs outils gratuits sont présentés dans le guide.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq4" id="faq4-btn">Est-ce que je risque d’endommager mon ordinateur ? <svg class="icon"><use href="#i-plus"/></svg></button></h3>
+        <div class="acc-panel" id="faq4" role="region" aria-labelledby="faq4-btn"><div class="acc-inner"><p>Les méthodes sont expliquées clairement afin d’éviter les mauvaises manipulations.</p></div></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false" aria-controls="faq5" id="faq5-btn">Mon PC est très lent, est-ce que cet ebook peut vraiment m’aider ? <svg class="icon"><use href="#i-plus"/></svg></button></h3>
+        <div class="acc-panel" id="faq5" role="region" aria-labelledby="faq5-btn"><div class="acc-inner"><p>Oui, il vous aidera à identifier les causes possibles et appliquer les bonnes solutions.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>PC Lent ou En Panne ? Le Guide Ultime de Dépannage</strong></p>
+    <p>© 2026 <span data-brand>Vision Digital Hub</span>. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- Barre d'achat fixe (mobile) -->
+<div class="sticky-cta" id="sticky-cta">
+  <div class="sticky-price"><s data-price-old></s> <strong data-price-now></strong></div>
+  <a class="btn btn-primary" data-pay href="#offre">Obtenir le guide</a>
+</div>
+
+<!-- Scripts : un fichier par bibliothèque -->
+<script src="js/config.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
